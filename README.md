@@ -19,7 +19,7 @@ The workflow emphasizes:
 ## Install
 
 ```bash
-npx skills add g6000/ultrafast-mvp-skills
+npx skills add kskueda/ultrafast-mvp-skills
 ```
 
 ## License
